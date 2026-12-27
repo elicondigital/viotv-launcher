@@ -1,0 +1,12 @@
+# Copy this file to local.properties and fill in your own values.
+# local.properties is gitignored and must never be committed.
+
+sdk.dir=/path/to/Android/sdk
+
+# Free TMDB credentials from https://www.themoviedb.org/settings/api
+# Discover and Universal Search need at least one of these.
+TMDB_API_KEY=
+TMDB_READ_ACCESS_TOKEN=
+
+# Optional ISO 3166-1 country code for TMDB watch providers. Default: CY
+TMDB_WATCH_REGION=CY
